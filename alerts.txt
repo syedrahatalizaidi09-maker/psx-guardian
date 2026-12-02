@@ -1,0 +1,4 @@
+# Telegram price alerts (sirf tab chalti hain jab Telegram secrets set hon)
+# Format: SYMBOL > price   ya   SYMBOL < price
+# LUCK > 800
+# HBL < 280

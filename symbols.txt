@@ -1,0 +1,5 @@
+# KSE-100 ki companies khud shamil hoti hain.
+# Inke ilawa jo company ka poora analysis chahiye, uska symbol neeche ek line mein likhein.
+# Misal:
+# PAEL
+# TPLP
